@@ -1,4 +1,4 @@
-GM Tracker uses [Nodejs](https://nodejs.org/) for the application, [Auth0](https://auth0.com/) for authentication & [MongoDB](https://www.mongodb.com/) for the database.
+GM Tracker is a NextJS/React app and uses [Nodejs](https://nodejs.org/) for the package management, [Auth0](https://auth0.com/) for authentication & [MongoDB](https://www.mongodb.com/) for the database.
  
 ## Configure Auth0
 The application has the Auth0 components already integrated into it. You just need to supply some connection info to get it working.
