@@ -1,6 +1,6 @@
 GM Tracker uses [Nodejs](https://nodejs.org/) for the application, [Auth0](https://auth0.com/) for authentication & [MongoDB](https://www.mongodb.com/) for the database.
  
-## Auth0
+## Configure Auth0
 The application has the Auth0 components already integrated into it. You just need to supply some connection info to get it working.
 You should get a free Auth0 account ready before running the application. 
 - Go to [Auth0](https://auth0.com/) to create the account
@@ -15,11 +15,11 @@ You should get a free Auth0 account ready before running the application.
 
 That's it for Auth0. If you have any issues setting this up, post in the Discussions area or ask in the Discord.
 
-## MongoDB
+## Configure MongoDB
 
 You can [install a local copy of MongoDB](https://www.mongodb.com/try/download/community) on Linux if you wish, or run a [Docker](https://www.mongodb.com/compatibility/docker) but I recommend using the free [MongoDB Atlas](https://www.mongodb.com/cloud/atlas/register) service.
 
-## Git
+## Download the Code
 
 You will need to clone or download and unzip this Github repository to your local machine.
 
@@ -28,12 +28,12 @@ You will need to clone or download and unzip this Github repository to your loca
 Then change into the project directory;
 `cd gm-tracker`
 
-## NodeJS
+## Install NodeJS & Project Depencencies
 
 - [Install NodeJS](https://nodejs.org/) if you don't already have it installed.
 - Install the project dependencies `npm i`
 
-## environment variables
+## Set the Project Environment Variables
 You now need to supply the app with the configuration details for Auth0 and MongoDB.
 - Open the project in your text editor or IDE e.g. VS Code
 - create a new file in the root of the directory called .env.local
@@ -52,7 +52,7 @@ AUTH0_SECRET=''
 
 - Save the file
 
-## Run the application
+## Run the Application
 - from your terminal, make sure you are in the root of the project folder;
   - `cd gm-tracker`
 - run the following command `npm run dev`
@@ -69,5 +69,5 @@ If everything has gone right you should be able to open the site in your browser
 To check everything is working, click the "Log In" button on the home page.
 Try to create a campaign and save it to see if the database connection is working.
 
-## Any Problems
+## Any Problems...
 
